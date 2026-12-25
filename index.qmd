@@ -1,7 +1,9 @@
 ---
-title: "website"
+title: "Damien Le Moël"
 ---
 
-This is a Quarto website.
+Doctorant au CERMICS sous la direction de Julien Reygner, Tony Lelièvre et Matthieu Caruel. 
+
+Title : Metastability and effective dynamics of mean field models, with applications to the mathematical modeling of cardiac contraction at the mesoscale. 
 
 To learn more about Quarto websites visit <https://quarto.org/docs/websites>.
