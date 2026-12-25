@@ -1,0 +1,20 @@
+project:
+  type: website
+  output-dir: docs
+
+website:
+  title: "Mon site"
+  navbar:
+    left:
+      - href: index.qmd
+        text: Accueil
+      - href: about.qmd
+        text: À propos
+
+lang: fr
+
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    toc: true
